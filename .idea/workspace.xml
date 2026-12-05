@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="01669484-ab4e-48f4-b653-00b54104f454" name="Changes" comment="initial angular commit">
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/public/images/dantsoumbou3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/public/images/finalised-artwork.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/components/music-project/music-project.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/components/music-project/music-project.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/components/music-project/music-project.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/components/music-project/music-project.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/components/previous-arrow/previous-arrow.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/components/previous-arrow/previous-arrow.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/components/previous-arrow/previous-arrow.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/components/previous-arrow/previous-arrow.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/biography/biography.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/biography/biography.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/biography/biography.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/biography/biography.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/common.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/homepage.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/homepage.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/homepage.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/homepage.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/music/music.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/music/music.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/music/music.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/music/music.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/poetry/poetry.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/poetry/poetry.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/poetry/poetry.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/poetry/poetry.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/shows/shows.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/shows/shows.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/shows/shows.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/homepage/shows/shows.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dantsoumbou-music/src/app/app.html" beforeDir="false" afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/app.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dantsoumbou-music/src/app/app.routes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/dantsoumbou-music/src/app/app.routes.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dantsoumbou-music/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/dantsoumbou-music/src/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;DanRobS&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/DanRobS/dantsoumboumusic.github.io.git&quot;,
+    &quot;accountId&quot;: &quot;18b72011-65dd-48a3-9917-7f58492e134e&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="5.708374502320045E-17" />
+      <entry key="MS500" value="6.764443801645519E-4" />
+      <entry key="S2" value="0.3094538120049624" />
+      <entry key="S5" value="1.184997093849205" />
+      <entry key="S10" value="1.8787718142971148" />
+      <entry key="S30" value="2.565338508070733" />
+      <entry key="S60" value="2.831132202522407" />
+      <entry key="M2" value="3.54308107506682" />
+      <entry key="M5" value="6.616790376950824" />
+      <entry key="M10" value="13.740960497257667" />
+      <entry key="M15" value="21.646835065439166" />
+      <entry key="M30" value="38.73694353869071" />
+      <entry key="H1" value="54.01224859356869" />
+      <entry key="H2" value="64.32891722581957" />
+      <entry key="H4" value="70.33829285565342" />
+      <entry key="D1" value="75.84142486592103" />
+      <entry key="W1" value="76.83326556705089" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000000022" />
+      <entry key="S30" value="1.0000204964144748" />
+      <entry key="S60" value="1.0072702629775376" />
+      <entry key="M2" value="1.1441828007276726" />
+      <entry key="M5" value="1.885247909128986" />
+      <entry key="M10" value="2.627836839672815" />
+      <entry key="M15" value="2.9952891189230773" />
+      <entry key="M30" value="3.446295830429298" />
+      <entry key="H1" value="3.7089526507721406" />
+      <entry key="H2" value="3.8507419202266018" />
+      <entry key="H4" value="3.9244130916366324" />
+      <entry key="D1" value="3.987267033209763" />
+      <entry key="W1" value="3.998177667091198" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="6.548707282261348E-11" />
+      <entry key="MS500" value="0.009843130134186296" />
+      <entry key="S2" value="0.6160814984499876" />
+      <entry key="S5" value="1.8060486615604903" />
+      <entry key="S10" value="2.6661203537983353" />
+      <entry key="S30" value="3.4885219653156185" />
+      <entry key="S60" value="3.7988786449504395" />
+      <entry key="M2" value="4.6655429988643045" />
+      <entry key="M5" value="8.490187517699166" />
+      <entry key="M10" value="16.361348084405922" />
+      <entry key="M15" value="24.636622428293762" />
+      <entry key="M30" value="42.180125351571476" />
+      <entry key="H1" value="57.71952546388325" />
+      <entry key="H2" value="68.1787866086769" />
+      <entry key="H4" value="74.26226026837062" />
+      <entry key="D1" value="79.82861624153388" />
+      <entry key="W1" value="80.83143239119526" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N3SGkCVeCD3QHo3KYjCS0sYIEK" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/dan/IdeaProjects/dantsoumboumusic.github.io/dantsoumbou-music/public",
+    "nodejs_package_manager_path": "npm",
+    "npm.start.executor": "Run",
+    "ts.external.directory.path": "/home/dan/IdeaProjects/dantsoumboumusic.github.io/dantsoumbou-music/node_modules/typescript/lib"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/dantsoumbou-music/public" />
+      <recent name="$PROJECT_DIR$/dantsoumbou-music/src/app" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/dantsoumbou-music/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="$USER_HOME$/.nvm/versions/node/v22.23.5/bin/node" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.start" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="01669484-ab4e-48f4-b653-00b54104f454" name="Changes" comment="" />
+      <created>1796474163845</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796474163845</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial angular commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial angular commit" />
+  </component>
+</project>
