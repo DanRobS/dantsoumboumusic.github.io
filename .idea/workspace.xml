@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="01669484-ab4e-48f4-b653-00b54104f454" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "DanRobS"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/DanRobS/dantsoumboumusic.github.io.git",
+    "accountId": "18b72011-65dd-48a3-9917-7f58492e134e"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.7827691379595112" />
+      <entry key="MS500" value="3.4562430747030723" />
+      <entry key="S2" value="9.751166840100758" />
+      <entry key="S5" value="17.379710908931763" />
+      <entry key="S10" value="23.335058072626953" />
+      <entry key="S30" value="30.698149092741687" />
+      <entry key="S60" value="35.60322974960944" />
+      <entry key="M2" value="42.49280682514376" />
+      <entry key="M5" value="52.11864654940046" />
+      <entry key="M10" value="57.287622951762486" />
+      <entry key="M15" value="59.33119304210824" />
+      <entry key="M30" value="61.56233974396415" />
+      <entry key="H1" value="62.75409779977154" />
+      <entry key="H2" value="63.370116781907456" />
+      <entry key="H4" value="63.68330440370602" />
+      <entry key="D1" value="63.94697199135427" />
+      <entry key="W1" value="63.99241853655641" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.735074932057061" />
+      <entry key="MS500" value="3.4209661478663698" />
+      <entry key="S2" value="9.720421894348602" />
+      <entry key="S5" value="17.356980756465926" />
+      <entry key="S10" value="23.319449130399782" />
+      <entry key="S30" value="30.691186899859336" />
+      <entry key="S60" value="35.59895131046576" />
+      <entry key="M2" value="42.48998941307559" />
+      <entry key="M5" value="52.1171418831869" />
+      <entry key="M10" value="57.286772063143914" />
+      <entry key="M15" value="59.3306001510303" />
+      <entry key="M30" value="61.562029409005504" />
+      <entry key="H1" value="62.75393894379533" />
+      <entry key="H2" value="63.3700364033942" />
+      <entry key="H4" value="63.68326397317784" />
+      <entry key="D1" value="63.94696521910968" />
+      <entry key="W1" value="63.9924175682605" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3N3SGkCVeCD3QHo3KYjCS0sYIEK" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "/home/dan/IdeaProjects/dantsoumboumusic.github.io/dantsoumbou-music/node_modules/typescript/lib"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="01669484-ab4e-48f4-b653-00b54104f454" name="Changes" comment="" />
+      <created>1796474163845</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796474163845</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
