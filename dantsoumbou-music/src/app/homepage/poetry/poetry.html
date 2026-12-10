@@ -1,1 +1,22 @@
 <previous-arrow></previous-arrow>
+<div class="container mt-4 mb-2">
+  <div class="row align-items-start">
+    <div class="col-4 pt-2">
+      <h6>En français</h6>
+      <p>
+      @for (poem of poemTitles; track $index; let first = $first) {
+        @if (!first) {
+          -
+        }
+        {{poem}}
+      }
+      </p>
+    </div>
+    <div class="poetry col d-flex flex-column">
+      <ngx-extended-pdf-viewer class="flex-grow" height="85vh"
+                               [showToolbar]="false"
+                               [src]="'/poetryfiles/trop_de_questions.pdf'">
+      </ngx-extended-pdf-viewer>
+    </div>
+  </div>
+</div>
