@@ -20,7 +20,7 @@
           <div class="modal-content" (click)="$event.stopPropagation()">
             <a class="mb-3" (click)="close()"><- retour</a>
             <ngx-extended-pdf-viewer
-              [src]="'/paroles/finalised/' + selectedSong"
+              [src]="'paroles/finalised/' + selectedSong"
               [showToolbar]="false"
               (onDocumentLoaded)="onDocumentLoaded()"
             ></ngx-extended-pdf-viewer>
