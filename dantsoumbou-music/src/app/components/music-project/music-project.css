@@ -5,3 +5,44 @@
 .music-row {
   text-align: left;
 }
+
+.songFile {
+  color: dimgrey !important;
+  text-decoration: none !important;
+  width: fit-content;
+}
+
+.songFile:hover {
+  cursor: pointer;
+  color: darkred !important;
+  text-decoration: underline !important;
+  font-weight: bold !important;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  overflow: hidden; /* ← prevents background scroll */
+}
+
+.modal-content {
+  position: relative;
+  width: 80vw;
+  height: 80vh;
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  overflow: hidden; /* ← keeps PDF inside */
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-content ngx-extended-pdf-viewer {
+  flex: 1;
+  min-height: 0; /* ← critical: allows flex child to shrink */
+}

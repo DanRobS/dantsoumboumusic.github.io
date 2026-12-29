@@ -2,12 +2,31 @@
   <div class="music-row mt-5">
     <div class="row">
       <div class="col mt-5">
-        <p><img [src]="imageSource" width="200" [alt]="alt">  {{projectName}}</p>
+        <p><img [src]="imageSource" width="200" [alt]="alt">  {{projectName}} </p>
         <a [href]="spotifyLink" target="_blank">spotify</a> /
         <a [href]="appleMusicLink" target="_blank">apple music</a> /
         <a [href]="youTubeMusicLink" target="_blank">youtube music</a> /
         <a [href]="deezerLink" target="_blank">deezer</a> /
         <a [href]="soundcloudLink" target="_blank">soundcloud</a>
+      </div>
+      <div class="col mt-5">
+        <h5 class="mb-3">Paroles</h5>
+        @for (song of songsList; track song;) {
+          <p class="songFile" (click)="openPdf(song)">{{ song.replaceAll("_", " ").replace(".pdf","") }} </p>
+        }
+
+        @if (selectedSong) {
+        <div class="modal-overlay" (click)="close()">
+          <div class="modal-content" (click)="$event.stopPropagation()">
+            <a class="mb-3" (click)="close()"><- retour</a>
+            <ngx-extended-pdf-viewer
+              [src]="'/paroles/finalised/' + selectedSong"
+              [showToolbar]="false"
+              (onDocumentLoaded)="onDocumentLoaded()"
+            ></ngx-extended-pdf-viewer>
+          </div>
+        </div>
+        }
       </div>
     </div>
   </div>

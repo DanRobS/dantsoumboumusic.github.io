@@ -1,9 +1,10 @@
 body {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+  height: 100dvh !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
 }
 
 footer {
-  margin-top: auto;
+  margin-top: auto !important;
 }
